@@ -1,0 +1,27 @@
+# Google OAuth credentials
+.env
+.env.*
+!.env.example
+
+# Database files
+database/*.sqlite
+database/*.sqlite-*
+database/*.db
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+site.tar.gz
+
+# Logs
+*.log
+npm-debug.log*
+
+# macOS files
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/

@@ -1,0 +1,3 @@
+date,party,type,category,subtotal,tax,total
+2026-11-29,Sample Supplier,Expense,Materials,10000,1800,11800
+2026-11-30,Sample Customer,Income,Revenue,25000,4500,29500
